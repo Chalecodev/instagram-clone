@@ -1,0 +1,18 @@
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 8px;
+}
+
+.story-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #ff004f; /* estilo de historia activa */
+}
+
+.story-item p {
+  font-size: 12px;
+  margin-top: 4px;
+}

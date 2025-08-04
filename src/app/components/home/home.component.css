@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+/* Stories list start */
+
+.stories-list {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* Stories list end */

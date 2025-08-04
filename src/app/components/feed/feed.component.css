@@ -1,0 +1,31 @@
+.feed-container {
+  max-width: 468px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.image-wrapper {
+  display: inline-block;
+}
+
+.image-wrapper .feed-Image {
+  width: 468px;
+  height: 585px;
+  display: block;
+}
+
+.image-wrapper p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.left-actions {
+    display: flex;
+    gap: 12px;
+}
